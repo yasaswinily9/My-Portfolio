@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yasaswini Lakshmi Yadla | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header>
+      <nav class="navbar">
+        <a href="#home" class="nav-logo">Yasaswini Lakshmi Yadla</a>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Mobile Menu Toggle -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+      <h1>Hi, I'm <span>Yasaswini Lakshmi Yadla</span></h1>
+      <p>Frontend Web Developer | HTML • CSS • JavaScript</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a Frontend Web Developer and B.Tech student passionate about
+        building responsive, interactive, and visually appealing web
+        applications. I enjoy exploring new technologies and continuously
+        improving my coding skills.
+      </p>
+
+      <p>
+        I specialize in frontend technologies and programming languages like
+        <strong>JavaScript, Python, and C++</strong>.
+      </p>
+
+      <h3>Key Projects:</h3>
+      <ul>
+        <li><strong>Nuvana:</strong>This gender-safety app provides real-time location tracking, instant SOS alerts, and trusted-contact support to ensure quick help and continuous protection in unsafe situations.</li>
+        <li><strong>Portfolio Website:</strong> A modern, responsive personal website</li>
+        <li><strong>Budget Calculator:</strong> Helps users track expenses and plan budgets</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="project-list">
+        <div class="project">
+          <h3>Nuvana</h3>
+          <p>This gender-safety app provides real-time location tracking, instant SOS alerts, and trusted-contact support to ensure quick help and continuous protection in unsafe situations.</p>
+        </div>
+
+        <div class="project">
+          <h3>Portfolio Website</h3>
+          <p>A sleek, responsive portfolio showcasing my skills and work.</p>
+        </div>
+
+        <div class="project">
+          <h3>Budget Calculator</h3>
+          <p>Helps users manage expenses and calculate monthly budgets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+
+      <form id="contact-form" autocomplete="off">
+        <label for="name">Name</label>
+        <input type="text" id="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+        <span id="formMsg"></span>
+      </form>
+    </section>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>

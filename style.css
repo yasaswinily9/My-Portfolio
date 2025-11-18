@@ -1,0 +1,204 @@
+/* ============================
+   GLOBAL STYLES
+============================ */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  background: #0d0f1a;        /* deep navy */
+  color: #f5f5ff;             /* soft white */
+}
+
+/* ============================
+   HEADER / NAV
+============================ */
+header {
+  width: 100%;
+  background: rgba(20, 22, 35, 0.9); /* glass dark */
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 100px;
+}
+
+.nav-logo {
+  font-size: 28px;
+  font-weight: 600;
+  color: #9ae6ff;            /* soft teal */
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: #e0e5ff;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  background: #a86bff;        /* lavender highlight */
+  color: white;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+
+.hamburger span {
+  width: 30px;
+  height: 3px;
+  background: #fff;
+  transition: 0.4s;
+}
+
+/* ============================
+   RESPONSIVE NAV
+============================ */
+@media (max-width: 900px) {
+  .navbar { padding: 20px 40px; }
+}
+
+@media (max-width: 700px) {
+  .nav-menu {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #141626;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    padding: 20px 0;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+/* ============================
+   SECTIONS
+============================ */
+section {
+  min-height: 100vh;
+  padding: 140px 32px 32px 32px;
+}
+
+/* Home */
+#home {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#home h1 span {
+  color: #9ae6ff;
+}
+
+#home p {
+  color: #cfcff9;
+  font-size: 1.2rem;
+}
+
+/* ============================
+   PROJECT CARDS
+============================ */
+.project-list {
+  display: grid;
+  gap: 2rem;
+}
+
+.project {
+  background: rgba(255, 255, 255, 0.08); /* glass */
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  padding: 1.5rem;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  background: rgba(168, 107, 255, 0.25); /* lavender tint */
+}
+
+/* ============================
+   CONTACT FORM
+============================ */
+form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 440px;
+ 
+}
+
+input,
+textarea,
+button {
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+  padding: 12px;
+}
+
+input,
+textarea {
+  background: #0f1020;
+  color: #fff;
+  border: 1px solid #3b3f53;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border: 1px solid #9ae6ff;
+}
+
+button {
+  background: #9ae6ff;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #7ed2f5;
+}
+
+/* Message */
+#formMsg {
+  color: #9ae6ff;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
